@@ -1,6 +1,6 @@
 # 02 · Ring-Road Lane Detector & Departure Warning
 
-[← all projects](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 A classical, fully explainable lane-marking detector for dashcam footage, the kind of system a
 regulator could audit line by line, unlike a black-box CNN. It finds both lane lines, estimates how
@@ -58,7 +58,9 @@ threshold, on gently curved roads with dashed and solid markings.
 ## How to run
 
 ```bash
-cd 02-lane-detector
+git clone https://github.com/vanoxide/cv-lane-detector
+cd cv-lane-detector
+pip install -r requirements.txt
 python evaluate.py                                   # benchmark + regenerates docs/ and results/
 python lane.py --video my_dashcam.mp4 --out lanes.mp4   # run on your own footage
 ```

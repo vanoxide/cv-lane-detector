@@ -14,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cvkit import label, hstack, save_gif, write_results  # noqa: E402
 from lane import LaneDetector, draw  # noqa: E402
 from synth import H, W, gt_line_x, make_clip  # noqa: E402
